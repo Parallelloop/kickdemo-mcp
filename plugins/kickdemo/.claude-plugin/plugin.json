@@ -1,0 +1,12 @@
+{
+  "name": "kickdemo",
+  "displayName": "Kickdemo",
+  "version": "1.0.0",
+  "description": "Make Motion Studio product videos with Claude through Kickdemo's MCP server: generate a film from a description or your website, see a picture of every screen, edit a screen, change the look, record voice-overs, share and export.",
+  "author": {
+    "name": "Kickdemo",
+    "url": "https://www.kickdemo.com"
+  },
+  "homepage": "https://www.kickdemo.com",
+  "keywords": ["kickdemo", "motion studio", "video", "product demo", "mcp"]
+}

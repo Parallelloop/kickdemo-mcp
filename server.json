@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kickdemo/motion-studio",
+  "title": "Kickdemo Motion Studio",
+  "description": "Make, check and edit animated product videos for software in your Kickdemo account.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.kickdemo.com/mcp"
+    }
+  ]
+}
