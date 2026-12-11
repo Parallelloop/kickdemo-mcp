@@ -12,8 +12,8 @@ The user's request: $ARGUMENTS
 If the request is empty, ask what they want: a new video (from a description or their website),
 changes to one of their videos (`list_videos` shows them), or a look at a video.
 
-The kickdemo MCP server makes animated product videos (designed product screens and motion) in
-the user's Kickdemo account. Every video is a project with a `video_id`.
+The kickdemo MCP server makes animated product videos (designed product screens, motion and an
+AI voice-over) in the user's Kickdemo account. Every video is a project with a `video_id`.
 
 ## Make a new video
 
@@ -49,9 +49,7 @@ the user's Kickdemo account. Every video is a project with a `video_id`.
   answer carries a picture of the new screen.
 - Colours, font, background pattern, framing or a headline, without AI or credits: `restyle_video`.
   Its done answer carries pictures of every screen.
-- Voice-over is not made through these tools: films made here are silent. The user can record or
-  add a voice-over for each screen in the studio (`studio_url`, Sound tab). Edits keep a screen's
-  existing voice-over.
+- A screen's narration: `set_screen_voiceover` with the line to read (about 2.3 words a second fits).
 - Every change is saved in the video at once; the user can also open `studio_url` to edit by hand.
 
 ## Share and export
@@ -63,7 +61,7 @@ the user's Kickdemo account. Every video is a project with a `video_id`.
 
 ## Good to know
 
-- Generations, screen edits and website reads use the workspace's AI credits. Ask
+- Generations, screen edits, website reads and voice-overs use the workspace's AI credits. Ask
   before starting more than one generation.
 - At most two jobs run at a time for a user. A job is kept for 6 hours.
 - Screen numbers start at 1. Generated films are 16:9.
