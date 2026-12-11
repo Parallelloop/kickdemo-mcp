@@ -1,7 +1,7 @@
 {
   "name": "kickdemo",
   "displayName": "Kickdemo",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "description": "Make and edit Kickdemo Motion Studio product videos from Claude: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export.",
   "author": {
     "name": "Kickdemo",
@@ -15,5 +15,7 @@
     "product demo",
     "mcp"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.kickdemo.com/privacy"
 }

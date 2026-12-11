@@ -10,7 +10,7 @@
       "name": "kickdemo",
       "source": "./plugins/kickdemo",
       "description": "/kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "category": "productivity",
       "tags": [
         "video",
