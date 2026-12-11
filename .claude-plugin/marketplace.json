@@ -4,15 +4,20 @@
     "name": "Kickdemo",
     "url": "https://www.kickdemo.com"
   },
-  "description": "Kickdemo for Claude Code: make, check and edit Motion Studio product videos from Claude.",
+  "description": "Kickdemo for Claude Code: one plugin, one command per Kickdemo feature (/kickdemo:motion-studio today).",
   "plugins": [
     {
       "name": "kickdemo",
       "source": "./plugins/kickdemo",
-      "description": "Make Motion Studio product videos with Claude: generate a film from a description or your website, see a picture of every screen, edit a screen, change the look, record voice-overs, share and export.",
-      "version": "1.0.0",
+      "description": "Kickdemo features as commands. /kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export.",
+      "version": "1.1.0",
       "category": "productivity",
-      "tags": ["video", "motion graphics", "product demo", "marketing"]
+      "tags": [
+        "video",
+        "motion graphics",
+        "product demo",
+        "marketing"
+      ]
     }
   ]
 }

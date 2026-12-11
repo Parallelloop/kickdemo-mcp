@@ -1,5 +1,5 @@
 ---
-name: kickdemo
+name: motion-studio
 description: Make, check and change Kickdemo Motion Studio product videos with the Kickdemo MCP tools. Use when the user wants a product video, launch film, explainer, motion graphic or SaaS ad for their app, or wants to change, preview, share or export a Kickdemo video.
 when_to_use: The user asks for a product, launch, explainer or demo video, a motion graphic or an ad for software, or mentions Kickdemo, Motion Studio or one of their Kickdemo videos.
 argument-hint: "[what to make or change, e.g. a video for https://example.com]"

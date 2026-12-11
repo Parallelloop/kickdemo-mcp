@@ -36,8 +36,8 @@ uses your own git sign-in). Make it public to let anyone install the plugin.
 
 ## The command
 
-`/kickdemo:kickdemo` (type `/kickdemo` and pick it) followed by what you want, for example
-`/kickdemo:kickdemo make a video for https://example.com`. Claude also uses it on its own when you
+`/kickdemo:motion-studio` (type `/kickdemo` and pick it) followed by what you want, for example
+`/kickdemo:motion-studio make a video for https://example.com`. Claude also uses it on its own when you
 ask for a product video.
 
 ## Sign in
@@ -77,7 +77,18 @@ To try this folder without installing it: `claude --plugin-dir ./plugins/kickdem
 .claude-plugin/marketplace.json        the marketplace (name: kickdemo)
 plugins/kickdemo/.claude-plugin/plugin.json
 plugins/kickdemo/.mcp.json             the MCP server (sign-in with OAuth)
-plugins/kickdemo/skills/kickdemo/SKILL.md   the /kickdemo:kickdemo command
+plugins/kickdemo/skills/motion-studio/SKILL.md   the /kickdemo:motion-studio command
 ```
+
+## Adding a Kickdemo feature
+
+One plugin, one command per feature: `/kickdemo:motion-studio` today, later e.g. `/kickdemo:demo-hub`
+and `/kickdemo:flow`. To add one:
+
+1. Add its tools to the same MCP server (`api.kickdemo.com/mcp`), named for the feature
+   (`flow_list`, `flow_create`...), so one sign-in covers every feature.
+2. Add `plugins/kickdemo/skills/<feature>/SKILL.md` with `name: <feature>`: how to use those tools.
+3. Raise `version` in `plugin.json` and `marketplace.json`, push. Users get it with
+   `/plugin marketplace update kickdemo`.
 
 Check changes with `claude plugin validate ./plugins/kickdemo` and `claude plugin validate .`.
