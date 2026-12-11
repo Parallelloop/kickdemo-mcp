@@ -62,11 +62,11 @@ works with the connector's tools too), or disconnect the connector.
 
 ## Use another Kickdemo server (testing)
 
-The plugin connects to `https://api.kickdemo.com/mcp`. To point it at another server, for example
-a local one, start Claude Code with:
+The plugin always connects to `https://api.kickdemo.com/mcp`. To test against another server, for
+example a local one, add it to Claude Code on its own:
 
 ```
-KICKDEMO_MCP_URL=http://localhost:5500/mcp claude
+claude mcp add --transport http kickdemo-local http://localhost:5500/mcp
 ```
 
 To try this folder without installing it: `claude --plugin-dir ./plugins/kickdemo`.

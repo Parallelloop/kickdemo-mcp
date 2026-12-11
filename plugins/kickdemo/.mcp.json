@@ -2,7 +2,7 @@
   "mcpServers": {
     "kickdemo": {
       "type": "http",
-      "url": "${KICKDEMO_MCP_URL:-https://api.kickdemo.com/mcp}"
+      "url": "https://api.kickdemo.com/mcp"
     }
   }
 }
