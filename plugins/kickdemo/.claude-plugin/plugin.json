@@ -1,8 +1,8 @@
 {
   "name": "kickdemo",
   "displayName": "Kickdemo",
-  "version": "1.1.0",
-  "description": "Kickdemo in Claude Code. /kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export. More Kickdemo features join as their own commands.",
+  "version": "1.2.0",
+  "description": "Kickdemo in Claude Code. /kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, sharing and export. More Kickdemo features join as their own commands.",
   "author": {
     "name": "Kickdemo",
     "url": "https://www.kickdemo.com"

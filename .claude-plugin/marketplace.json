@@ -9,8 +9,8 @@
     {
       "name": "kickdemo",
       "source": "./plugins/kickdemo",
-      "description": "Kickdemo features as commands. /kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export.",
-      "version": "1.1.0",
+      "description": "Kickdemo features as commands. /kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, sharing and export.",
+      "version": "1.2.0",
       "category": "productivity",
       "tags": [
         "video",
