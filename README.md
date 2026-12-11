@@ -20,14 +20,14 @@ on one of those that you were invited to.
 In Claude Code:
 
 ```
-/plugin marketplace add Parallelloop/kickdemo-motion-studio-mcp
+/plugin marketplace add Parallelloop/kickdemo-mcp
 /plugin install kickdemo@kickdemo
 ```
 
 or from a terminal:
 
 ```
-claude plugin marketplace add Parallelloop/kickdemo-motion-studio-mcp
+claude plugin marketplace add Parallelloop/kickdemo-mcp
 claude plugin install kickdemo@kickdemo
 ```
 
