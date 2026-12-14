@@ -9,8 +9,8 @@
     {
       "name": "kickdemo",
       "source": "./plugins/kickdemo",
-      "description": "/kickdemo:motion-studio makes and edits Motion Studio product videos: a film from a description or your website, a picture of every screen, screen edits, a new look, voice-overs, sharing and export.",
-      "version": "1.4.1",
+      "description": "/kickdemo:motion-studio. Design and render Kickdemo Motion Studio product videos from Claude: Kickdemo lays out your product's screens from your website or description and renders them as a motion-graphic video you can review, edit, share and export as an MP4.",
+      "version": "1.5.0",
       "category": "productivity",
       "tags": [
         "video",

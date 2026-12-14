@@ -9,7 +9,6 @@ What Claude can then do for you:
 - make a video from a description or your product's website (about 3 to 6 minutes),
 - send you a picture of every screen in its final look, and a private preview link (7 days),
 - change one screen with AI, change colours, font, background and framing without AI,
-- record a new voice-over line for a screen,
 - share the video with a public link, or export an MP4.
 
 You need a Kickdemo account on a plan with Motion Studio (Scale, Team or Growth), or a workspace
