@@ -2,14 +2,12 @@
 name: motion-studio
 description: Plan, design, review and change Kickdemo Motion Studio product videos with the Kickdemo MCP tools. Use when the user wants a product walkthrough, launch film, explainer, motion graphic or SaaS ad for their app, or wants to change, preview, share or export a Kickdemo video.
 when_to_use: The user asks for a product, launch, explainer or demo video, a motion graphic or an ad for software, or mentions Kickdemo, Motion Studio or one of their Kickdemo videos.
-argument-hint: "[what to make or change, e.g. a video for https://example.com]"
+argument-hint: "[what to make or change, e.g. a video for your product's website]"
 ---
 
 # Kickdemo Motion Studio videos
 
-The user's request: $ARGUMENTS
-
-If the request is empty, ask what they want: a new video (from a description or their website),
+If the user hasn't said what they want, ask: a new video (from a description or their website),
 changes to one of their videos (`list_videos` shows them), or a look at a video.
 
 The kickdemo MCP server builds animated product videos in the user's Kickdemo account: it writes the
@@ -60,7 +58,7 @@ designed screens with motion, like slides exported as a video. It makes no voice
 - `share_video` turns on a public link anyone can open. Only use it when the user asks to share
   publicly; for checking the video themselves, the private `preview_url` is enough.
 - `export_video` renders an MP4 (about 3 to 6 minutes for a one-minute film). When it is done the
-  owner also gets an email; `get_job_status` then gives a download link that works for 10 minutes.
+  owner also gets an email; `get_job_status` then gives a link to the MP4 that works for 10 minutes.
 
 ## Good to know
 
