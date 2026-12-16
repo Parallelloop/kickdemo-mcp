@@ -10,7 +10,7 @@
       "name": "kickdemo",
       "source": "./plugins/kickdemo",
       "description": "/kickdemo:motion-studio. Design and render Kickdemo Motion Studio product videos from Claude: Kickdemo lays out your product's screens from your website or description and renders them as a motion-graphic video you can review, edit, share and export as an MP4.",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "category": "productivity",
       "tags": [
         "video",
